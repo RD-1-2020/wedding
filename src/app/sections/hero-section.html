@@ -31,7 +31,7 @@
           class="hero-kicker motion-hero mb-2 font-sans text-sm font-semibold tracking-[0.1em] text-real-gold uppercase"
           style="--motion-delay: 0ms"
         >
-          Приглашение на свадьбу
+          Свадьба состоялась
         </p>
         <h1
           id="hero-heading"
@@ -50,31 +50,13 @@
         <div class="h-px w-24 bg-real-gold/50" aria-hidden="true"></div>
       </div>
 
-      <div class="w-full lg:w-auto" aria-live="polite">
+      <div class="w-full lg:w-auto">
         <p
-          class="hero-kicker motion-hero mb-4 font-sans text-sm font-semibold tracking-[0.1em] text-surface-bright/90 uppercase lg:text-right"
+          class="hero-kicker motion-hero font-sans text-sm font-semibold tracking-[0.1em] text-surface-bright/90 uppercase lg:text-right"
           style="--motion-delay: 200ms"
         >
-          До начала праздника
+          Праздник уже прошёл
         </p>
-        <dl class="countdown-row motion-hero" style="--motion-delay: 250ms">
-          <div class="countdown-tile motion-hero" style="--motion-delay: 280ms">
-            <dt class="mb-2 font-sans text-[0.625rem] font-medium tracking-wide text-surface-bright uppercase opacity-90 sm:text-xs sm:tracking-wider">Дней</dt>
-            <dd class="font-display text-2xl leading-8 font-medium text-real-gold sm:text-[1.75rem] sm:leading-9">{{ pad(remaining().days) }}</dd>
-          </div>
-          <div class="countdown-tile motion-hero" style="--motion-delay: 340ms">
-            <dt class="mb-2 font-sans text-[0.625rem] font-medium tracking-wide text-surface-bright uppercase opacity-90 sm:text-xs sm:tracking-wider">Часов</dt>
-            <dd class="font-display text-2xl leading-8 font-medium text-real-gold sm:text-[1.75rem] sm:leading-9">{{ pad(remaining().hours) }}</dd>
-          </div>
-          <div class="countdown-tile motion-hero" style="--motion-delay: 400ms">
-            <dt class="mb-2 font-sans text-[0.625rem] font-medium tracking-wide text-surface-bright uppercase opacity-90 sm:text-xs sm:tracking-wider">Минут</dt>
-            <dd class="font-display text-2xl leading-8 font-medium text-real-gold sm:text-[1.75rem] sm:leading-9">{{ pad(remaining().minutes) }}</dd>
-          </div>
-          <div class="countdown-tile motion-hero" style="--motion-delay: 450ms">
-            <dt class="mb-2 font-sans text-[0.625rem] font-medium tracking-wide text-surface-bright uppercase opacity-90 sm:text-xs sm:tracking-wider">Секунд</dt>
-            <dd class="font-display text-2xl leading-8 font-medium text-real-gold sm:text-[1.75rem] sm:leading-9">{{ pad(remaining().seconds) }}</dd>
-          </div>
-        </dl>
       </div>
     </div>
   </div>

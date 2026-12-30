@@ -39,5 +39,4 @@
 
 ## Отложено
 
-- URL Cloud Run в `RSVP_FUNCTION_URL` — плейсхолдер до деплоя `functions/rsvp`; секреты Telegram только в env функции.
 - Живые фото вместо JPEG-заглушек в `src/assets/photos/`.

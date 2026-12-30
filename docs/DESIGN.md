@@ -5,7 +5,7 @@
 
 Реализация на Angular — **Angular Material (Material 3)**. Не shadcn/ui, не Spartan, не weddingpost-волна, не лонгрид Yami-Buzzy `#time-line`. Старые токены dusty-rose `#C4A4A5`, powder `#F4E8E1`, cream `#F3E5C8` и горчица `#C6A15B` **сняты**.
 
-Функционал (`full=true`, RSVP, виджеты карт) — `docs/requirements.md`.
+Функционал (`full=true`, благодарность после свадьбы, виджеты карт) — `docs/requirements.md`.
 
 ## Бренд и принципы
 
@@ -97,8 +97,8 @@
 
 ## Компоненты (M3)
 
-- **Primary button:** powder-pink, текст charcoal; или secondary-filled `#967c61` / on-secondary для «Отправить» как в `code.html`.
-- **Secondary:** обводка real-gold 1.5px, текст charcoal (календарь / RSVP).
+- **Primary button:** powder-pink, текст charcoal; или secondary-filled `#967c61` / on-secondary.
+- **Secondary:** обводка real-gold 1.5px, текст charcoal (календарь).
 - **TopAppBar:** sticky, surface/90, blur, нижняя граница powder-pink/30, без тяжёлой тени. Слева italic **V&D**, центр/справа nav, справа `calendar_month`.
 - **Поля:** outlined, фокус — real-gold + мягкое свечение.
 - **Чипы** невеста/жених: powder-pink, charcoal, pill — если появятся роли.
@@ -108,13 +108,13 @@
 
 Порядок как в `code.html` (Must):
 
-1. Sticky TopAppBar — V&D; якоря История / Программа / Детали / RSVP; иконка календаря  
-2. Hero `#home` — eyebrow «Приглашение на свадьбу», неон «Вероника и Дмитрий», дата, таймер  
+1. Sticky TopAppBar — V&D; якоря История / Программа / Детали / Спасибо; иконка календаря  
+2. Hero `#home` — eyebrow «Свадьба состоялась», неон «Вероника и Дмитрий», дата, «Праздник уже прошёл»  
 3. Короткое приветствие  
 4. «Наша история» `#story` — **четыре** карточки  
 5. «Программа дня» `#program` — золотой вертикальный таймлайн  
 6. «Для гостей» `#details` — подарки, дресс-код, гардероб/этаж, Марина  
-7. RSVP `#rsvp`  
+7. Благодарность `#rsvp`  
 8. «Локации» — две карточки + виджет(ы) Яндекс.Карт  
 9. Footer V&D  
 
@@ -122,11 +122,11 @@
 
 Полноэкранный блок: фото-слот + градиентный оверлей (primary/surface/powder-pink), поверх — invitation card.
 
-- Eyebrow label-lg, real-gold, caps: «Приглашение на свадьбу»
+- Eyebrow label-lg, real-gold, caps: «Свадьба состоялась»
 - Имена: `neon-invitation`, неон (real-gold + neon-glow)
 - Дата Playfair: «26 декабря 2026»
 - Тонкая золотая линейка
-- «До начала праздника» + четыре стеклянных плитки: Дни / Часы / Минуты / Секунды
+- «Праздник уже прошёл»
 
 ## Наша история
 
@@ -149,9 +149,9 @@
 
 Карточки M3 с иконками Material Symbols. Тексты, пересекающиеся с `docs/user-requirements.md`, брать дословно оттуда (дресс-код, цветы/подарки, этаж, гардероб, Марина). Ссылки Telegram/VK — реальные URL, не `#`.
 
-## RSVP
+## После свадьбы
 
-Карточка-форма: outlined fields, чекбоксы, кнопка «Отправить» secondary. Срок 15 ноября — рядом с формой (даже если в макете его нет).
+Секция `#rsvp` — карточка без формы: свадьба уже прошла, спасибо гостям, фотографии скоро появятся в гостевом чате. Ссылки на чат нет.
 
 ## Локации и карта
 
