@@ -201,58 +201,6 @@
     object-fit: cover;
   }
 
-  .countdown-row {
-    display: grid;
-    width: 100%;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.5rem;
-  }
-
-  @media (min-width: 768px) {
-    .countdown-row {
-      gap: 1rem;
-    }
-  }
-
-  @media (min-width: 1024px) {
-    .countdown-row {
-      width: max-content;
-      margin-left: auto;
-    }
-  }
-
-  .countdown-tile {
-    display: flex;
-    min-width: 0;
-    width: 100%;
-    flex-direction: column;
-    align-items: center;
-    border-radius: 12px;
-    background: color-mix(in srgb, #fff8f7 18%, transparent);
-    padding: 0.75rem 0.2rem;
-    box-shadow: 0 4px 20px rgb(244 194 194 / 15%);
-    backdrop-filter: blur(4px);
-  }
-
-  .countdown-tile dt {
-    overflow: hidden;
-    max-width: 100%;
-    text-overflow: clip;
-    white-space: nowrap;
-  }
-
-  @media (min-width: 400px) {
-    .countdown-tile {
-      padding: 1rem 0.5rem;
-    }
-  }
-
-  @media (min-width: 768px) {
-    .countdown-tile {
-      padding: 1rem 0.75rem;
-    }
-  }
-
   .timeline-line {
     pointer-events: none;
     position: absolute;
@@ -290,12 +238,6 @@
   transition-duration: 500ms;
   transition-timing-function: ease-out;
   transition-delay: var(--motion-delay, 0ms);
-}
-
-.countdown-row.motion-hero {
-  opacity: 1;
-  transform: none;
-  transition: none;
 }
 
 .motion-hero--in,
@@ -344,8 +286,7 @@
   .motion-hero,
   .motion-reveal,
   .motion-hero.motion-hero--in,
-  .motion-reveal.motion-reveal--in,
-  .countdown-row.motion-hero {
+  .motion-reveal.motion-reveal--in {
     opacity: 1;
     transform: none;
     transition: none;

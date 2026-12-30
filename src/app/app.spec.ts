@@ -30,6 +30,11 @@ describe('App', () => {
     expect(compiled.textContent).toContain('2025');
     expect(compiled.textContent).not.toContain('Знакомство');
     expect(compiled.textContent).toContain('Спасибо');
+    expect(compiled.textContent).toContain('Свадьба состоялась');
+    expect(compiled.textContent).toContain('Праздник уже прошёл');
+    expect(compiled.querySelector('#home .countdown-row')).toBeNull();
+    expect(compiled.querySelector('#home .countdown-tile')).toBeNull();
+    expect(compiled.textContent).not.toContain('Дней');
     expect(compiled.textContent).not.toContain('RSVP');
     expect(compiled.querySelector('img[alt="Вероника и Дмитрий"]')).toBeTruthy();
     expect(compiled.textContent).toContain('Программа дня');
