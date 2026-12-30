@@ -48,10 +48,8 @@ CTA, линейки и орнаменты — тонкий градиент high
 - `src/styles.css`
 - `components.json`
 - `libs/ui/`
-- `functions/rsvp/index.js`
 - `src/assets/photos/` (18 заглушек NFR-05, без пересборки)
 
 ## Отложено
 
-- URL Cloud Run в `RSVP_FUNCTION_URL` — плейсхолдер до деплоя `functions/rsvp`; секреты Telegram только в env функции.
 - Живые фото вместо JPEG-заглушек.

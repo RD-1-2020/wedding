@@ -64,5 +64,4 @@ Material-переменные: `--mat-sys-primary`, `--mat-sys-primary-container
 - Золотой вертикальный таймлайн вместо S-кривой weddingpost
 - Карточки «Для гостей» с Material Symbols; две карточки локаций
 - Footer V&D, ритм секций 120px / max 1200px
-- URL Cloud Run в `RSVP_FUNCTION_URL` — плейсхолдер
 - Живые фото в `src/assets/photos/`

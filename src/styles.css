@@ -280,36 +280,6 @@
   .timeline-node--bloom {
     box-shadow: 0 0 16px 6px color-mix(in srgb, var(--powder-pink) 55%, transparent);
   }
-
-  .rsvp-fields {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  .rsvp-toggle-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-  }
-
-  .rsvp-feedback {
-    margin-top: 1.25rem;
-    padding: 0.875rem 1rem;
-    border-radius: 8px;
-    font: var(--mat-sys-body-medium);
-  }
-
-  .rsvp-feedback--ok {
-    background: var(--mat-sys-tertiary-container);
-    color: var(--mat-sys-on-tertiary-container);
-  }
-
-  .rsvp-feedback--error {
-    background: var(--mat-sys-error-container);
-    color: var(--mat-sys-on-error-container);
-  }
 }
 
 .motion-hero,
